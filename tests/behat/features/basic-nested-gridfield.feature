@@ -98,23 +98,23 @@ I want to see all children of non-hierarchical relational data in nested GridFie
       Then I click on the ".nested-gridfield.odd button[value='Category']" element
       And I should see "Branch Node Two" in the ".nested-gridfield.odd .ss-gridfield-item.first.odd" element
       And I should see "Branch Node One" in the ".nested-gridfield.odd .ss-gridfield-item.last.even" element
-      When I click on the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(2) button" element
-      And I should see "Leaf Node One" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(1)" element
-      And I should see "Leaf Node Two" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(2)" element
-      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(3)" element
-      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(4)" element
+      When I click on the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(2) button" element
+      And I should see "Leaf Node One" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(1)" element
+      And I should see "Leaf Node Two" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(2)" element
+      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(3)" element
+      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(4)" element
       ## Category: Leaf Node 1 -> A, Leaf Node 4 -> B, Leaf Node 3 -> C, Leaf Node 4 -> D
       ## First request returns ASC order   
       Then I click on the ".nested-gridfield.odd .nested-gridfield button[value='Category']" element
       And I should see "Leaf Node One" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item.first.odd" element
-      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(2)" element
-      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(3)" element
+      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(2)" element
+      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(3)" element
       And I should see "Leaf Node Two" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item.last.even" element
       ## Second request returns DESC order 
       And I click on the ".nested-gridfield.odd .nested-gridfield button[value='Category']" element
       And I should see "Leaf Node Two" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item.first.odd" element
-      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(2)" element
-      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item:nth-of-type(3)" element
+      And I should see "Leaf Node Three" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(2)" element
+      And I should see "Leaf Node Four" in the ".nested-gridfield.odd .nested-gridfield tr.ss-gridfield-item:nth-of-type(3)" element
       And I should see "Leaf Node One" in the ".nested-gridfield.odd .nested-gridfield .ss-gridfield-item.last.even" element
 
   Scenario: I can to filter items in nested GridField
@@ -132,12 +132,12 @@ I want to see all children of non-hierarchical relational data in nested GridFie
 Scenario: I want to see all non-relational data in nested GridField
     Given I go to "/admin/nested-gridfield-section/non-relational-data"
       And I should see "Data Set 1" in the ".ss-gridfield-item.first.odd" element
-      When I click on the ".ss-gridfield-item:nth-of-type(1) button" element
-      Then I should see "Walmart" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(1)" element
-      And I should see "ExxonMobil" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(2)" element
-      And I should see "Royal Dutch Shell" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(3)" element
-      And I should see "BP" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(4)" element
-      And I should see "Sinopec" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(5)" element
+      When I click on the "tr.ss-gridfield-item:nth-of-type(1) button" element
+      Then I should see "Walmart" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(1)" element
+      And I should see "ExxonMobil" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(2)" element
+      And I should see "Royal Dutch Shell" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(3)" element
+      And I should see "BP" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(4)" element
+      And I should see "Sinopec" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(5)" element
       Then I click on the ".nested-gridfield.odd button[value='Name']" element
-      Then I should see "BP" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(1)" element
-      And I should see "Walmart" in the ".nested-gridfield.odd .ss-gridfield-item:nth-of-type(5)" element
+      Then I should see "BP" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(1)" element
+      And I should see "Walmart" in the ".nested-gridfield.odd tr.ss-gridfield-item:nth-of-type(5)" element
